@@ -636,3 +636,5 @@ Fecha,Hora,Pais,Estado,Ciudad,Latitud,Longitud,AQI_US,Contaminante_Principal,Tem
 2026-12-18,21:30:39,Mexico,Jalisco,Ajijic,20.30325,-103.25476,77,p2,22,51
 2026-12-19,03:37:47,Mexico,Nuevo Leon,Bosques de San Pedro,25.60139,-100.17972,65,p2,14,69
 2026-12-19,03:37:53,Mexico,Jalisco,Ajijic,20.30325,-103.25476,74,p2,19,55
+2026-12-19,11:24:05,Mexico,Nuevo Leon,Bosques de San Pedro,25.60139,-100.17972,29,p2,13,79
+2026-12-19,11:24:11,Mexico,Jalisco,Ajijic,20.30325,-103.25476,43,p2,15,74
