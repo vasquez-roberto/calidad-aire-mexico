@@ -718,3 +718,5 @@ Fecha,Hora,Pais,Estado,Ciudad,Latitud,Longitud,AQI_US,Contaminante_Principal,Tem
 2027-01-01,05:01:32,Mexico,Jalisco,Ajijic,20.30325,-103.25476,129,p2,19,45
 2027-01-01,14:24:16,Mexico,Nuevo Leon,Bosques de San Pedro,25.60139,-100.17972,61,p2,15,50
 2027-01-01,14:24:23,Mexico,Jalisco,Ajijic,20.30325,-103.25476,74,p2,15,59
+2027-01-01,23:10:22,Mexico,Nuevo Leon,Bosques de San Pedro,25.60139,-100.17972,98,p2,25,38
+2027-01-01,23:10:28,Mexico,Jalisco,Ajijic,20.30325,-103.25476,64,p2,23,33
